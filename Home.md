@@ -1,0 +1,1 @@
+This code is designed to run on an arduino (or compatible) which will live inside the ceiling of a house and have various sensors attached. It started with a microwave motion sensor to detect human movement. It publishes to MQTT on certain triggers. It is intended to be able to host multiple sensors.
